@@ -1,0 +1,3 @@
+C:/Users/vladl/OneDrive/Робочий стіл/ConstructionFirmDB/cmake-build-debug/CMakeFiles/ConstructionFirmDB.dir
+C:/Users/vladl/OneDrive/Робочий стіл/ConstructionFirmDB/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/vladl/OneDrive/Робочий стіл/ConstructionFirmDB/cmake-build-debug/CMakeFiles/rebuild_cache.dir
